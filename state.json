@@ -8,12 +8,12 @@
   "Civil Service - Govt Security Cyber Degree (Level 6)": {
     "open": false,
     "hash": "",
-    "error": "404 Client Error: Not Found for url: https://www.civil-service-careers.gov.uk/government-security-cyber-degree-apprenticeship-level-6/",
+    "error": "403 Client Error: Forbidden for url: https://www.civil-service-careers.gov.uk/government-security-cyber-degree-apprenticeship-level-6/",
     "snippet": ""
   },
   "amazon.jobs - Cyber apprentice (UK)": {
     "open": true,
-    "hash": "beb380fdd1c0fd9008b9870c43dbd1db769be74e15b2695b4f23ff39e2423135",
+    "hash": "e12b92ce649239579245ba6c977beb39fc872fe842298df6ffeb73db5f000ef3",
     "error": null,
     "snippet": "...{\"error\":null,\"hits\":1,\"facets\":{},\"content\":{\"sidebar\":{},\"search_results..."
   },

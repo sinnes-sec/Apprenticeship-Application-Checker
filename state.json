@@ -8,7 +8,7 @@
   "Civil Service - Govt Security Cyber Degree (Level 6)": {
     "open": false,
     "hash": "",
-    "error": "404 Client Error: Not Found for url: https://www.civil-service-careers.gov.uk/government-security-cyber-degree-apprenticeship-level-6/",
+    "error": "403 Client Error: Forbidden for url: https://www.civil-service-careers.gov.uk/government-security-cyber-degree-apprenticeship-level-6/",
     "snippet": ""
   },
   "amazon.jobs - Cyber apprentice (UK)": {
@@ -23,7 +23,8 @@
       "VAC2000065742": "Cyber Security Apprentice",
       "VAC2000068591": "Cybersecurity Analyst Apprenticeship",
       "VAC2000065865": "Digital and Technology Solutions Degree Apprenticeship - Cyber Security Pathway",
-      "VAC2000062893": "IT & Cyber Operations Apprentice"
+      "VAC2000062893": "IT & Cyber Operations Apprentice",
+      "VAC2000067918": "Information Security Apprentice (London)"
     },
     "error": null
   },
